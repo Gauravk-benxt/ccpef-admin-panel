@@ -14,6 +14,24 @@ export default defineType({
       validation: (Rule) => Rule.required(),
     }),
     defineField({
+      name: 'date',
+      title: 'Newsletter Date',
+      type: 'date',
+    }),
+    defineField({
+      name: 'image',
+      title: 'Newsletter Image',
+      type: 'image',
+      options: {
+        hotspot: true,
+      },
+    }),
+    defineField({
+      name: 'description',
+      title: 'Description',
+      type: 'text',
+    }),
+    defineField({
       name: 'pdf',
       title: 'Newsletter PDF',
       type: 'file',
