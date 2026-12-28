@@ -7,7 +7,7 @@ export default defineConfig({
   name: 'default',
   title: 'CCPEF ADMIN PANEL',
 
-  projectId: 'dbscf9i7',
+  projectId: '6yb0i9jf',
   dataset: 'production',
 
   plugins: [structureTool(), visionTool()],
